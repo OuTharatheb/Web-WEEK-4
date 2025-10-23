@@ -1,0 +1,28 @@
+body {
+    background: grey;
+    font-family: sans-serif;
+}
+div{
+    background-color: azure;
+    padding: 20px 10px 20px 10px;
+    margin:0 100px 30px 100px;
+    border-radius: 10px;
+}
+.BTN1{
+    background-color: aqua;
+   
+}
+.BTN2{
+    background-color: rgb(201, 211, 84);
+   
+}
+.BTN3{
+    background-color: rgb(219, 73, 226);
+   
+}
+button{
+    cursor: pointer;
+    border-radius: 30px;
+    border: none;
+    padding: 5px;
+}

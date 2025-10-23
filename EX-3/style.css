@@ -1,0 +1,22 @@
+/* TODO */
+button{
+    width: 200px;
+    height: 100px;;
+    background-color: pink;
+    border: 3px solid gray;
+    border-radius: 10px;
+    padding: 10px;
+    box-sizing: content-box;
+    font-size: 50px;
+}
+button:hover{
+    width: 200px;
+    height: 100px;
+    background-color: rgb(217, 109, 217);
+    border: 3px solid rgb(89, 87, 87);
+    border-radius: 10px;
+    padding: 10px;
+    box-sizing: content-box;
+    cursor: pointer;
+    font-size: 50px;
+}
